@@ -1,0 +1,2130 @@
+[
+  {
+    "term_en": "Kyros",
+    "trans_100": "Kyros",
+    "trans_50": "Kyros",
+    "category": "Nhân vật / Chúa Tể",
+    "context_description": "Chúa Tể (Overlord) tối cao và bí ẩn của Đế chế, kẻ đã chinh phục gần như toàn bộ lục địa Terratus bằng luật pháp sắt đá và ma pháp Sắc Lệnh (Edict). Giới tính và diện mạo thực sự của Kyros vẫn là bí ẩn.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Overlord",
+    "trans_100": "Chúa Tể",
+    "trans_50": "Overlord",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu tối cao dành riêng cho Kyros, người cai trị tuyệt đối toàn bộ Đế chế và đứng trên tất cả các Archon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Archon",
+    "trans_100": "Chấp Chính",
+    "trans_50": "Archon",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Bậc siêu phàm nắm giữ ma pháp bẩm sinh hùng mạnh và quyền lực tối cao ngay dưới trướng Kyros, được giao cai quản các quân đoàn, lãnh địa hoặc nhánh quyền lực chuyên biệt. [Cần chốt ở Bước 3]",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fatebinder",
+    "trans_100": "Phán Quan Định Mệnh",
+    "trans_50": "Fatebinder",
+    "category": "Danh hiệu / Nhân vật chính",
+    "context_description": "Chức vị của nhân vật chính — thẩm phán, sứ giả và chấp pháp viên tinh nhuệ thuộc Tòa Án Tunon, có quyền tuyên đọc Sắc Lệnh của Kyros, phân xử tranh chấp giữa các quân đoàn và hành quyết kẻ phản loạn tại The Tiers. [Cần chốt ở Bước 3]",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tunon",
+    "trans_100": "Tunon",
+    "trans_50": "Tunon",
+    "category": "Nhân vật / Archon",
+    "context_description": "Tunon the Adjudicator — Chấp Chính Công Lý (Archon of Justice), người đứng đầu Tòa Án Định Mệnh và là cấp trên trực tiếp của nhân vật chính.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Tunon the Adjudicator",
+    "trans_100": "Tunon Đấng Phán Xét",
+    "trans_50": "Tunon the Adjudicator",
+    "category": "Nhân vật / Archon",
+    "context_description": "Danh hiệu đầy đủ của Tunon, Archon of Justice — người nắm quyền tài phán tối cao của Kyros tại các vùng đất bị chinh phục.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Archon of Justice",
+    "trans_100": "Chấp Chính Công Lý",
+    "trans_50": "Archon of Justice",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của Tunon the Adjudicator, người đứng đầu hệ thống luật pháp và các Fatebinder của Đế chế Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Graven Ashe",
+    "trans_100": "Graven Ashe",
+    "trans_50": "Graven Ashe",
+    "category": "Nhân vật / Archon",
+    "context_description": "Chấp Chính Chiến Tranh (Archon of War) và thống lĩnh quân đoàn Disfavored. Từng là đại tướng phương Bắc cuối cùng chống lại Kyros trước khi quy phục; có liên kết ma pháp bảo hộ với binh lính dưới quyền.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Archon of War",
+    "trans_100": "Chấp Chính Chiến Tranh",
+    "trans_50": "Archon of War",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của Graven Ashe, người chỉ huy quân đoàn thiết giáp tinh nhuệ Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Voices of Nerat",
+    "trans_100": "Ngàn Tiếng Nerat",
+    "trans_50": "The Voices of Nerat",
+    "category": "Nhân vật / Archon",
+    "context_description": "Chấp Chính Bí Mật (Archon of Secrets), trùm tình báo của Kyros và thủ lĩnh Scarlet Chorus. Kẻ vừa thiên tài vừa điên loạn, có khả năng nuốt chửng tâm trí nạn nhân vào đầu mình. [Cần chốt ở Bước 3]",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Archon of Secrets",
+    "trans_100": "Chấp Chính Bí Mật",
+    "trans_50": "Archon of Secrets",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của The Voices of Nerat, kẻ điều hành mạng lưới gián điệp và quân đoàn Scarlet Chorus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bleden Mark",
+    "trans_100": "Bleden Mark",
+    "trans_50": "Bleden Mark",
+    "category": "Nhân vật / Archon",
+    "context_description": "Chấp Chính Bóng Tối (Archon of Shadows), sát thủ lạnh lùng và đao phủ thầm lặng của Kyros, bậc thầy thao túng bóng đêm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Archon of Shadows",
+    "trans_100": "Chấp Chính Bóng Tối",
+    "trans_50": "Archon of Shadows",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của Bleden Mark, đao phủ và sát thủ tối mật trực thuộc Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cairn",
+    "trans_100": "Cairn",
+    "trans_50": "Cairn",
+    "category": "Nhân vật / Archon",
+    "context_description": "Chấp Chính Đá Tảng (Archon of Stone), thực thể khổng lồ bậc thầy đất đá, kẻ phản bội Kyros trong cuộc chinh phạt The Tiers và bị giam hãm tại Stone Sea bởi Sắc Lệnh Đá.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Archon of Stone",
+    "trans_100": "Chấp Chính Đá Tảng",
+    "trans_50": "Archon of Stone",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của Cairn, vị Archon điều khiển đất đá từng làm phản tại vùng đất Azure.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sirin",
+    "trans_100": "Sirin",
+    "trans_50": "Sirin",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Chấp Chính Khúc Ca (Archon of Song) và là một trong 6 đồng đội; cô gái trẻ sở hữu giọng hát ma pháp đủ sức khống chế tâm trí hàng ngàn người, từng bị Nerat giam cầm bằng Mũ Khóa Songbird's Bridle.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Archon of Song",
+    "trans_100": "Chấp Chính Khúc Ca",
+    "trans_50": "Archon of Song",
+    "category": "Danh hiệu / Quyền lực",
+    "context_description": "Danh hiệu của Sirin, người có giọng hát ma thuật thao túng cảm xúc và ý chí đám đông.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Orphan Midwife",
+    "trans_100": "Bà Đỡ Trẻ Mồ Côi",
+    "trans_50": "Orphan Midwife",
+    "category": "Nhân vật / Archon",
+    "context_description": "Archon of Rebirth (Chấp Chính Tái Sinh), vị Archon cổ xưa nổi tiếng với quyền năng chữa lành và tái tạo.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Barik",
+    "trans_100": "Barik",
+    "trans_50": "Barik",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Chiến binh Stone Shield trung thành của quân đoàn Disfavored; bị Sắc Lệnh Bão Tố hàn dính vĩnh viễn vào bộ giáp sắt nung chảy tại Sentinel Stand Keep.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Verse",
+    "trans_100": "Verse",
+    "trans_50": "Verse",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Nữ chiến binh Scarlet Fury sắc sảo, ngông nghênh và chết chóc của Scarlet Chorus; chiến đấu nhanh nhẹn như vũ điệu và ẩn giấu nỗi đau mất đồng đội.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Lantry",
+    "trans_100": "Lantry",
+    "trans_50": "Lantry",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Học giả kiêm sử gia lớn tuổi của Trường Bút Mực (School of Ink and Quill), uyên bác về cổ ngữ, lịch sử và Ấn Phù phép thuật.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Eb",
+    "trans_100": "Eb",
+    "trans_50": "Eb",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Pháp sư Thủy Triều (Tidecaster) cuối cùng còn sót lại của School of Tides, thành thạo phép nước và ánh trăng Gravelight; mang lòng bất phục đối với ách cai trị của Kyros.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Kills-in-Shadow",
+    "trans_100": "Sát Ảnh",
+    "trans_50": "Kills-in-Shadow",
+    "category": "Nhân vật / Đồng đội",
+    "context_description": "Nữ chiến binh thú nhân (Beastwoman) cuối cùng của bộ tộc Shadowhunters; to lớn, khát máu, tôn sùng sức mạnh tuyệt đối và trung thành với kẻ xứng đáng làm Thủ Lĩnh (Alpha). [Cần chốt ở Bước 3]",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tarkis Arri",
+    "trans_100": "Tarkis Arri",
+    "trans_50": "Tarkis Arri",
+    "category": "Nhân vật / NPC",
+    "context_description": "Thủ lĩnh phản quân Vendrien Guard tại Vendrien's Well, người dẫn dắt lực lượng kháng chiến chống lại hai quân đoàn của Kyros.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Fifth Eye",
+    "trans_100": "Ngũ Nhãn",
+    "trans_50": "Fifth Eye",
+    "category": "Nhân vật / NPC",
+    "context_description": "Chỉ huy cấp cao khét tiếng và tàn bạo của Scarlet Chorus tại Vendrien's Well.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Marshal Erenyos",
+    "trans_100": "Thiết Soái Erenyos",
+    "trans_50": "Iron Marshal Erenyos",
+    "category": "Nhân vật / NPC",
+    "context_description": "Nữ thống lĩnh quân đoàn Iron Guard của Disfavored, cánh tay phải nghiêm khắc của Graven Ashe.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fatebinder Calio",
+    "trans_100": "Phán Quan Định Mệnh Calio",
+    "trans_50": "Fatebinder Calio",
+    "category": "Nhân vật / NPC",
+    "context_description": "Đồng nghiệp Fatebinder dưới quyền Tunon, thường làm sứ giả truyền tin và huấn luyện kỹ năng tại Vendrien's Well.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Zdenya",
+    "trans_100": "Zdenya",
+    "trans_50": "Zdenya",
+    "category": "Nhân vật / NPC",
+    "context_description": "Bậc thầy rèn của Hội Rèn Ma Pháp (Forge-Bound) tại Lethian's Crossing, người chế tác các trang bị sắt ma thuật và Magebane Helm.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Pelox Tyrel",
+    "trans_100": "Pelox Tyrel",
+    "trans_50": "Pelox Tyrel",
+    "category": "Nhân vật / NPC",
+    "context_description": "Cựu binh và chỉ huy địa phương thuộc lực lượng kháng chiến tại Echocall Crossing.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Matani Sybil",
+    "trans_100": "Matani Sybil",
+    "trans_50": "Matani Sybil",
+    "category": "Nhân vật / NPC",
+    "context_description": "Nữ chỉ huy kiên cường của tàn quân Unbroken tại Sentinel Stand thuộc Blade Grave.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Prima",
+    "trans_100": "Thủ Lĩnh Tộc Thú",
+    "trans_50": "Prima",
+    "category": "Danh hiệu / Thú nhân",
+    "context_description": "Thủ lĩnh tối cao của một bộ tộc Beastmen, hầu như luôn do nữ thú nhân mạnh nhất nắm giữ thông qua quyết đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bolverk",
+    "trans_100": "Phó Thủ Lĩnh Tộc Thú",
+    "trans_50": "Bolverk",
+    "category": "Danh hiệu / Thú nhân",
+    "context_description": "Vị trí phó thủ lĩnh đứng thứ hai trong bộ tộc Beastmen, thường do nữ thú nhân hung dữ bậc nhất đảm nhiệm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Caitiff",
+    "trans_100": "Kẻ Bị Ruồng Bỏ",
+    "trans_50": "Caitiff",
+    "category": "Danh hiệu / Thú nhân",
+    "context_description": "Thú nhân (Beast) tự rời bỏ hoặc bị trục xuất khỏi bộ tộc của mình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Regents of Stalwart",
+    "trans_100": "Hội Đồng Nhiếp Chính Stalwart",
+    "trans_50": "Regents of Stalwart",
+    "category": "Danh hiệu / Chính trị",
+    "context_description": "Cơ quan cai trị truyền thống của vương quốc Stalwart trước khi sụp đổ trước Sắc Lệnh của Kyros; đứng đầu là Đệ Nhất Nhiếp Chính (First Regent).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Court of Tunon",
+    "trans_100": "Tòa Án Tunon",
+    "trans_50": "Court of Tunon",
+    "category": "Tổ chức / Pháp trị",
+    "context_description": "Cơ quan tư pháp tối cao của Đế chế Kyros tại The Tiers, nơi các Fatebinder xét xử và duy trì Luật Kyros dưới quyền Tunon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Disfavored",
+    "trans_100": "Quân Đoàn Thất Sủng",
+    "trans_50": "The Disfavored",
+    "category": "Phe phái",
+    "context_description": "Quân đoàn bộ binh thiết giáp tinh nhuệ, kỷ luật thép và thuần huyết phương Bắc dưới quyền Archon Graven Ashe. Tự hào về kỷ luật và coi thường dân The Tiers cũng như Scarlet Chorus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Guard",
+    "trans_100": "Thiết Vệ Quân",
+    "trans_50": "Iron Guard",
+    "category": "Đơn vị quân sự",
+    "context_description": "Bộ chỉ huy và lực lượng tinh nhuệ bậc nhất của quân đoàn Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Earthshaker",
+    "trans_100": "Pháp Sư Địa Chấn",
+    "trans_50": "Earthshaker",
+    "category": "Đơn vị quân sự",
+    "context_description": "Đội pháp sư hệ đá và địa chấn của quân đoàn Disfavored, từng chịu ảnh hưởng của Archon Cairn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Walker",
+    "trans_100": "Thiết Bộ Binh",
+    "trans_50": "Iron Walker",
+    "category": "Đơn vị quân sự",
+    "context_description": "Những chiến binh to lớn, mặc giáp sắt nặng và nguy hiểm nhất của quân đoàn Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stone Shield",
+    "trans_100": "Thạch Thuẫn Quân",
+    "trans_50": "Stone Shield",
+    "category": "Đơn vị quân sự",
+    "context_description": "Lực lượng bộ binh đông đảo nhất trong Disfavored, chiến đấu theo đội hình khiên vững chắc như tường đá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crescent Runner",
+    "trans_100": "Khinh Binh Trăng Khuyết",
+    "trans_50": "Crescent Runner",
+    "category": "Đơn vị quân sự",
+    "context_description": "Đội xung kích cơ động mặc giáp nhẹ của quân đoàn Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oath Bound",
+    "trans_100": "Thiết Thệ Quân",
+    "trans_50": "Oath Bound",
+    "category": "Đơn vị quân sự",
+    "context_description": "Nhóm tinh nhuệ tuyên thệ trung thành tuyệt đối bên trong quân đoàn Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Scarlet Chorus",
+    "trans_100": "Hợp Xướng Đỏ",
+    "trans_50": "The Scarlet Chorus",
+    "category": "Phe phái",
+    "context_description": "Đạo quân khổng lồ, hỗn loạn gồm lính bắt buộc và kẻ khát máu dưới trướng The Voices of Nerat; tôn thờ quy luật mạnh được yếu thua và chiêu mộ tù binh bằng máu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Scarlet Fury",
+    "trans_100": "Nữ Cuồng Chiến Đỏ",
+    "trans_50": "Scarlet Fury",
+    "category": "Đơn vị quân sự",
+    "context_description": "Lực lượng đặc nhiệm thiện chiến của Scarlet Chorus, nổi tiếng với tốc độ và sự tàn nhẫn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crimson Spears",
+    "trans_100": "Huyết Thương Đội",
+    "trans_50": "Crimson Spears",
+    "category": "Đơn vị quân sự",
+    "context_description": "Nhóm cận vệ tinh nhuệ trực thuộc cá nhân The Voices of Nerat trong Scarlet Chorus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blood Chanter",
+    "trans_100": "Huyết Chú Sư",
+    "trans_50": "Blood Chanter",
+    "category": "Đơn vị quân sự",
+    "context_description": "Đội pháp sư của Scarlet Chorus, sử dụng hỏa pháp và nghi lễ máu trên chiến trường.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blood Hound",
+    "trans_100": "Huyết Khuyển",
+    "trans_50": "Blood Hound",
+    "category": "Đơn vị quân sự",
+    "context_description": "Pháp sư tập sự của Scarlet Chorus chưa kiểm soát được Ấn Phù, chiến đấu bằng năng lượng bộc phát hỗn loạn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Horde",
+    "trans_100": "Bầy Đàn",
+    "trans_50": "Horde",
+    "category": "Đơn vị quân sự",
+    "context_description": "Đám đông lính tân binh vô kỷ luật và đông đảo của Scarlet Chorus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vendrien Guard",
+    "trans_100": "Vệ Binh Vendrien",
+    "trans_50": "Vendrien Guard",
+    "category": "Phe phái",
+    "context_description": "Đội cận vệ danh dự của Nhà Vendrien (vương quốc Apex), trở thành nòng cốt của phe Kháng Chiến (Tiersmen Rebels) chống lại sự chiếm đóng của Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Unbroken",
+    "trans_100": "Quân Đoàn Bất Khuất",
+    "trans_50": "The Unbroken",
+    "category": "Phe phái",
+    "context_description": "Tàn quân danh dự của vương quốc Stalwart từng là đội quân tinh nhuệ nhất The Tiers trước khi bị Sắc Lệnh Bão Tố đánh tan tại Blade Grave.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Forge-Bound",
+    "trans_100": "Hội Rèn Ma Pháp",
+    "trans_50": "Forge-Bound",
+    "category": "Phe phái",
+    "context_description": "Hội thợ rèn pháp sư của Đế chế Kyros, những người duy nhất nắm giữ bí thuật luyện sắt và yểm ma pháp vào vũ khí, áo giáp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sages' Guild",
+    "trans_100": "Hội Hiền Triết",
+    "trans_50": "Sages' Guild",
+    "category": "Phe phái",
+    "context_description": "Tổ chức học giả và pháp sư lưu giữ tri thức cổ tại Vellum Citadel trước khi nơi đây bị Sắc Lệnh Lửa biến thành Thư Viện Cháy.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sage",
+    "trans_100": "Hiền Triết",
+    "trans_50": "Sage",
+    "category": "Tổ chức / Học thuật",
+    "context_description": "Thành viên học giả – pháp sư thuộc Hội Hiền Triết (Sages' Guild) chuyên nghiên cứu và bảo tồn tri thức cổ xưa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "School of Ink and Quill",
+    "trans_100": "Trường Bút Mực",
+    "trans_50": "School of Ink and Quill",
+    "category": "Phe phái",
+    "context_description": "Học phái ghi chép lịch sử, đào tạo thư lại và vận hành mạng lưới bồ câu đưa thư (Missives) khắp The Tiers; Lantry xuất thân từ đây.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "School of Tides",
+    "trans_100": "Trường Thủy Triều",
+    "trans_50": "School of Tides",
+    "category": "Phe phái",
+    "context_description": "Học phái pháp sư hùng mạnh xưa kia tại Haven và Apex chuyên về ma pháp nước, biển cả và ánh trăng (Tidecasting); bị xóa sổ khi Kyros xâm lược.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "School of Wild Wrath",
+    "trans_100": "Trường Cuồng Nộ",
+    "trans_50": "School of Wild Wrath",
+    "category": "Phe phái",
+    "context_description": "Học phái pháp sư đánh thuê hung bạo hoạt động tại The Tiers trước cuộc chinh phạt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bronze Brotherhood",
+    "trans_100": "Huynh Đệ Đồng Thau",
+    "trans_50": "Bronze Brotherhood",
+    "category": "Phe phái",
+    "context_description": "Đoàn lính đánh thuê thiện chiến đến từ các Thành Bang Tự Do (Free Cities), thường hoạt động tại Haven và tôn sùng lũ Bane như hiện thân của hủy diệt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stonestalkers",
+    "trans_100": "Bộ Tộc Săn Đá",
+    "trans_50": "Stonestalkers",
+    "category": "Phe phái",
+    "context_description": "Bộ tộc thú nhân (Beastmen) lớn nhất còn sống sót tại Stone Sea sau cuộc chinh phạt của Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Shadowhunters",
+    "trans_100": "Bộ Tộc Săn Bóng",
+    "trans_50": "Shadowhunters",
+    "category": "Phe phái",
+    "context_description": "Bộ tộc thú nhân bóng tối hung dữ đã bị tận diệt; Kills-in-Shadow là thành viên cuối cùng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Beastmen",
+    "trans_100": "Thú Nhân",
+    "trans_50": "Beastmen",
+    "category": "Chủng tộc",
+    "context_description": "Chủng tộc người thú bản địa tại The Tiers, sống theo chế độ mẫu hệ bộ tộc tôn thờ sức mạnh và bản năng săn mồi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Beastwoman",
+    "trans_100": "Nữ Thú Nhân",
+    "trans_50": "Beastwoman",
+    "category": "Chủng tộc",
+    "context_description": "Chiến binh thú nhân giống cái — giữ vai trò thống trị và chiến đấu chủ lực trong xã hội Beastmen.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tiersmen",
+    "trans_100": "Dân Vùng Tiers",
+    "trans_50": "Tiersmen",
+    "category": "Chủng tộc / Xã hội",
+    "context_description": "Cư dân bản địa của bán đảo The Tiers, vốn tự trị và rời rạc trước khi bị quân đội Kyros từ phương Bắc xâm chiếm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bane",
+    "trans_100": "Tà Linh Bane",
+    "trans_50": "Bane",
+    "category": "Sinh vật / Ma quái",
+    "context_description": "Thực thể năng lượng bí ẩn, hung tợn cư ngụ trong Cổ Thành (Oldwalls) và xuất hiện từ các vết nứt thực tại, tấn công cả con người lẫn Thú Nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Scourge",
+    "trans_100": "Bane Tai Ương",
+    "trans_50": "Scourge",
+    "category": "Sinh vật / Ma quái",
+    "context_description": "Dạng Bane phổ biến và hung hãn nhất, thường săn mồi theo bầy đàn áp sát.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Malice",
+    "trans_100": "Bane Ác Ý",
+    "trans_50": "Malice",
+    "category": "Sinh vật / Ma quái",
+    "context_description": "Dạng Bane hiếm gặp và cực kỳ nguy hiểm, chạm vào có thể hút cạn sinh lực nạn nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wisp",
+    "trans_100": "Bane U Hồn",
+    "trans_50": "Wisp",
+    "category": "Sinh vật / Ma quái",
+    "context_description": "Dạng Bane yếu nhất, hình thể mờ ảo và di chuyển chậm chạp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Havoc",
+    "trans_100": "Bane Hủy Diệt",
+    "trans_50": "Havoc",
+    "category": "Sinh vật / Ma quái",
+    "context_description": "Dạng Bane quyền năng kinh hoàng trong truyền thuyết, sức hủy diệt sánh ngang ác mộng sống.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Chrysalis",
+    "trans_100": "Côn Trùng Kén Sáng",
+    "trans_50": "Chrysalis",
+    "category": "Sinh vật",
+    "context_description": "Loài côn trùng ký sinh cánh sặc sỡ thường bay thành đàn quanh vùng đất bị ảnh hưởng bởi ma pháp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Flightless",
+    "trans_100": "Chim Không Cánh",
+    "trans_50": "Flightless",
+    "category": "Sinh vật",
+    "context_description": "Loài chim chạy màu xám nâu hung hăng phổ biến khắp The Tiers, được nuôi lấy thịt và kéo hàng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Terratus",
+    "trans_100": "Terratus",
+    "trans_50": "Terratus",
+    "category": "Địa danh / Thế giới",
+    "context_description": "Tên gọi thế giới đã biết trong game, phần lớn đã nằm dưới ách cai trị của Đế chế Kyros.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "The Tiers",
+    "trans_100": "Vùng Tiers",
+    "trans_50": "The Tiers",
+    "category": "Địa danh / Vùng lãnh thổ",
+    "context_description": "Bán đảo đồi núi hẻo lánh ở phía tây bắc Terratus — góc đất tự do cuối cùng trở thành chiến trường chính của chiến dịch chinh phạt trong game. [Cần chốt ở Bước 3]",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Northern Empire",
+    "trans_100": "Đế Chế Phương Bắc",
+    "trans_50": "Northern Empire",
+    "category": "Địa danh / Vùng lãnh thổ",
+    "context_description": "Quốc gia hùng mạnh cuối cùng sụp đổ trước Kyros trước khi Đế chế tiến đánh The Tiers; quê hương của người Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Younger Realms",
+    "trans_100": "Các Vương Quốc Trẻ",
+    "trans_50": "Younger Realms",
+    "category": "Địa danh / Vùng lãnh thổ",
+    "context_description": "Tên gọi chung cho bốn vương quốc chính tại The Tiers trước cuộc chinh phạt: Azure, Apex, Stalwart và Haven.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stalwart",
+    "trans_100": "Stalwart",
+    "trans_50": "Stalwart",
+    "category": "Địa danh / Vương quốc",
+    "context_description": "Vương quốc kiêu hùng của đội quân Unbroken, bị Sắc Lệnh Bão Tố tàn phá biến thành Blade Grave.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Apex",
+    "trans_100": "Apex",
+    "trans_50": "Apex",
+    "category": "Địa danh / Vương quốc",
+    "context_description": "Vương quốc nội địa do Nhà Vendrien cai trị, quê hương của Vendrien Guard.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Haven",
+    "trans_100": "Haven",
+    "trans_50": "Haven",
+    "category": "Địa danh / Vương quốc",
+    "context_description": "Vương quốc ven biển nổi tiếng về thương mại và nội chiến giữa các lãnh chúa, nơi tọa lạc Lethian's Crossing.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Azure",
+    "trans_100": "Azure",
+    "trans_50": "Azure",
+    "category": "Địa danh / Vương quốc",
+    "context_description": "Vương quốc rộng lớn và trù phú nhất trong Younger Realms trước khi Sắc Lệnh Đá biến nơi đây thành Stone Sea.",
+    "do_not_translate": true
+  },
+  {
+    "term_en": "Contested Lands",
+    "trans_100": "Vùng Đất Tranh Chấp",
+    "trans_50": "Contested Lands",
+    "category": "Địa danh / Vùng lãnh thổ",
+    "context_description": "Dải đất đệm bất ổn giữa các vương quốc tại The Tiers, thường xuyên xảy ra giao tranh biên giới.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blade Grave",
+    "trans_100": "Mộ Kiếm",
+    "trans_50": "Blade Grave",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Tàn tích đầy bão tố và vũ khí gỉ sét của vương quốc Stalwart sau khi hứng chịu Sắc Lệnh Bão Tố của Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stone Sea",
+    "trans_100": "Biển Đá",
+    "trans_50": "Stone Sea",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Vùng đất nứt toác, hóa đá và sụp lún còn sót lại của vương quốc Azure sau Sắc Lệnh Đá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vendrien's Well",
+    "trans_100": "Giếng Vendrien",
+    "trans_50": "Vendrien's Well",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Thung lũng chiến lược ở Apex — chiến trường mở màn Màn 1 nơi xảy ra Sắc Lệnh Hành Quyết.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ascension Hall",
+    "trans_100": "Điện Thăng Hoa",
+    "trans_50": "Ascension Hall",
+    "category": "Địa danh / Công trình",
+    "context_description": "Nội điện trên đỉnh pháo đài cổ tại Vendrien's Well, nơi diễn ra trận quyết chiến Màn 1 và thức tỉnh Tháp Đỉnh đầu tiên.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lethian's Crossing",
+    "trans_100": "Ngã Tư Lethian",
+    "trans_50": "Lethian's Crossing",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Thị trấn giao thương và khai mỏ sắt nằm bên giao lộ Cổ Thành (Oldwalls) thuộc vùng Haven.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Burning Library",
+    "trans_100": "Thư Viện Cháy",
+    "trans_50": "Burning Library",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Tàn tích chìm trong biển lửa dung nham của Vellum Citadel sau khi hứng chịu Sắc Lệnh Lửa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vellum Citadel",
+    "trans_100": "Thành Quách Giấy Da",
+    "trans_50": "Vellum Citadel",
+    "category": "Địa danh / Công trình",
+    "context_description": "Thánh địa lưu giữ tri thức cổ của Hội Hiền Triết trước khi bị thiêu rụi thành Thư Viện Cháy.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Silent Archive",
+    "trans_100": "Kho Lưu Trữ Tĩnh Lặng",
+    "trans_50": "Silent Archive",
+    "category": "Địa danh / Công trình",
+    "context_description": "Thư khố bí mật dưới lòng Thư Viện Cháy, nơi cất giữ các cổ vật và bí mật bị cấm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bastard City",
+    "trans_100": "Thành Phố Con Hoang",
+    "trans_50": "Bastard City",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Thành phố lớn nằm giữa biên giới Đế Chế Phương Bắc và The Tiers, đặt tổng hành dinh Tòa Án Tunon.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bastard's Wound",
+    "trans_100": "Vết Thương Vùng Bastard",
+    "trans_50": "Bastard's Wound",
+    "category": "Địa danh / DLC",
+    "context_description": "Khu định cư ngầm trái phép của người tị nạn ẩn sâu trong vùng núi Bastard Tier (bối cảnh bản mở rộng VX2).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sentinel Stand",
+    "trans_100": "Pháo Đài Vọng Gác",
+    "trans_50": "Sentinel Stand",
+    "category": "Địa danh / Công trình",
+    "context_description": "Pháo đài kiên cố cuối cùng của quân Unbroken tại Blade Grave, nơi Barik bị hàn vào bộ giáp sắt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Plainsgate",
+    "trans_100": "Cổng Bình Nguyên",
+    "trans_50": "Plainsgate",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Thị trấn nằm ở cửa ngõ Stone Sea; có thể bị biến thành Halfgate tùy theo quyết định Conquest (token động `[Plainsgate]`).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Halfgate",
+    "trans_100": "Cổng Đổ Nát",
+    "trans_50": "Halfgate",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Tên gọi mới của Plainsgate sau khi bị tàn phá một nửa trong chiến dịch Conquest.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Echocall Crossing",
+    "trans_100": "Bến Vọng Âm",
+    "trans_50": "Echocall Crossing",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Ngôi làng nhỏ ven sông tại Vendrien's Well, tiền đồn sớm của phe nổi dậy và nơi giao tranh đầu Màn 1.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Cacophony",
+    "trans_100": "Thành Hỗn Âm",
+    "trans_50": "Cacophony",
+    "category": "Địa danh / Công trình",
+    "context_description": "Pháo đài tổng hành dinh hỗn loạn của The Voices of Nerat và quân đoàn Scarlet Chorus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Hearth",
+    "trans_100": "Lò Rèn Sắt",
+    "trans_50": "Iron Hearth",
+    "category": "Địa danh / Công trình",
+    "context_description": "Pháo đài phòng thủ kiên cố của Graven Ashe và quân đoàn Disfavored.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Duskwatch",
+    "trans_100": "Trạm Canh Hoàng Hôn",
+    "trans_50": "Duskwatch",
+    "category": "Địa danh / Công trình",
+    "context_description": "Pháo đài biên phòng tại vùng Blade Grave.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Twin Rivers",
+    "trans_100": "Song Hà",
+    "trans_50": "Twin Rivers",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Khu vực cổ thành và ngã ba sông gần Lethian's Crossing.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oldwalls",
+    "trans_100": "Cổ Thành",
+    "trans_50": "Oldwalls",
+    "category": "Địa danh / Cổ đại",
+    "context_description": "Hệ thống tường thành đá khổng lồ kỳ bí có từ trước thời Kyros, do nền văn minh cổ xây dựng; bên trong chứa đầy cơ quan cổ và lũ Bane, bị Kyros cấm dân thường đặt chân vào.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spire",
+    "trans_100": "Tháp Đỉnh",
+    "trans_50": "Spire",
+    "category": "Địa danh / Căn cứ",
+    "context_description": "Những ngọn tháp cổ đại chọc trời tỏa năng lượng ma pháp rải khắp The Tiers. Khi Fatebinder đánh thức, Spire trở thành căn cứ chính có thể nâng cấp (Thư viện, Lò rèn, Y xá, Bãi tập) và dịch chuyển nhanh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Terratus Grave",
+    "trans_100": "Mộ Địa Terratus",
+    "trans_50": "Terratus Grave",
+    "category": "Thiên văn / Lore",
+    "context_description": "Mặt trăng lớn hơn trong hai mặt trăng của Terratus, khóa thủy triều phía trên kinh đô của Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Interloper",
+    "trans_100": "Kẻ Xâm Nhập",
+    "trans_50": "Interloper",
+    "category": "Thiên văn / Lore",
+    "context_description": "Mặt trăng nhỏ và đặc hơn của Terratus, di chuyển nhanh trên bầu trời; nguồn gốc của ma pháp ánh trăng Gravelight.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict",
+    "trans_100": "Sắc Lệnh",
+    "trans_50": "Edict",
+    "category": "Ma pháp / Lore",
+    "context_description": "Ma pháp hủy diệt tối thượng của Kyros — một mệnh lệnh có sức mạnh biến đổi thời tiết, tàn phá cả vùng đất và giết cả địch lẫn ta cho đến khi điều kiện giải trừ bí ẩn được hoàn tất.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Execution",
+    "trans_100": "Sắc Lệnh Hành Quyết",
+    "trans_50": "Edict of Execution",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh Kyros giáng xuống Vendrien's Well năm 431 TR: nếu Ascension Hall không thất thủ trước Ngày Kiếm (Day of Swords), toàn bộ sinh linh trong thung lũng sẽ bị chôn vùi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Storms",
+    "trans_100": "Sắc Lệnh Bão Tố",
+    "trans_50": "Edict of Storms",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh giáng xuống vương quốc Stalwart năm 430 TR, tạo ra cơn bão sét vĩnh cửu tàn phá đất đai thành Blade Grave.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Fire",
+    "trans_100": "Sắc Lệnh Lửa",
+    "trans_50": "Edict of Fire",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh thiêu rụi Vellum Citadel, biến trung tâm tri thức lớn nhất The Tiers thành Thư Viện Cháy.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Stone",
+    "trans_100": "Sắc Lệnh Đá",
+    "trans_50": "Edict of Stone",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh gây động đất và hóa đá vương quốc Azure thành Biển Đá (Stone Sea) nhằm trừng phạt Archon Cairn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Malediction",
+    "trans_100": "Sắc Lệnh Nguyền Rủa",
+    "trans_50": "Edict of Malediction",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh bẻ cong sợi chỉ định mệnh, gieo tai ương và suy nhược lên kẻ thù trong phạm vi rộng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Edict of Nightfall",
+    "trans_100": "Sắc Lệnh Đêm Vĩnh Hằng",
+    "trans_50": "Edict of Nightfall",
+    "category": "Sắc Lệnh",
+    "context_description": "Sắc lệnh phủ bóng tối vĩnh viễn xuống một vùng đất khiến cây cối lụi tàn và dân chúng tuyệt vọng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Conquest",
+    "trans_100": "Chiến Dịch Chinh Phạt",
+    "trans_50": "Conquest",
+    "category": "Cơ chế / Cốt truyện",
+    "context_description": "Giai đoạn nhập vai mở đầu kéo dài 3 năm (428–430 TR), nơi người chơi tự quyết định số phận các vùng đất tại The Tiers trước khi bắt đầu Màn 1.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Kyros' Peace",
+    "trans_100": "Hòa Bình Kyros",
+    "trans_50": "Kyros' Peace",
+    "category": "Lore / Chính trị",
+    "context_description": "Trật tự sắt đá mà Đế chế áp đặt lên các vùng đất đã khuất phục: tuân theo Luật Kyros hoặc bị nghiền nát.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Day of Swords",
+    "trans_100": "Ngày Kiếm",
+    "trans_50": "Day of Swords",
+    "category": "Lịch pháp / Lore",
+    "context_description": "Ngày trọng đại đánh dấu mốc thời hạn của Sắc Lệnh Hành Quyết tại Vendrien's Well.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Span",
+    "trans_100": "Tuần Kỳ",
+    "trans_50": "Span",
+    "category": "Lịch pháp / Lore",
+    "context_description": "Đơn vị tháng trong lịch Đế chế Kyros: một năm có 14 Span, mỗi Span dài 26 ngày.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Copper Ring",
+    "trans_100": "Vòng Đồng",
+    "trans_50": "Copper Ring",
+    "category": "Tiền tệ",
+    "context_description": "Đơn vị tiền tệ chuẩn trong Đế chế Kyros — những chiếc vòng đồng mỏng có thể xâu chuỗi để giao dịch.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rings",
+    "trans_100": "Tiền Vòng Đồng",
+    "trans_50": "Rings",
+    "category": "Tiền tệ",
+    "context_description": "Đơn vị tiền tệ trong giao dịch mua bán tại The Tiers (gọi tắt của Copper Rings; trong hội thoại có thể nói gọn là 'vòng đồng').",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bronze Weapons",
+    "trans_100": "Vũ Khí Đồng",
+    "trans_50": "Bronze Weapons",
+    "category": "Trang bị / Lore",
+    "context_description": "Trang bị tiêu chuẩn suốt nhiều thế kỷ tại The Tiers trước khi Đế chế mang công nghệ sắt vào.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Iron Weapons",
+    "trans_100": "Vũ Khí Sắt",
+    "trans_50": "Iron Weapons",
+    "category": "Trang bị / Lore",
+    "context_description": "Vũ khí rèn từ sắt — bí mật độc quyền của Hội Rèn Ma Pháp (Forge-Bound) thuộc Đế chế Kyros, sắc bén và vượt trội đồng thau.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Azurelith",
+    "trans_100": "Đá Lam Tinh",
+    "trans_50": "Azurelith",
+    "category": "Vật liệu / Lore",
+    "context_description": "Loại khoáng thạch thấm đẫm ma lực kết tinh tại Stone Sea sau Sắc Lệnh Đá của Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Torchkey",
+    "trans_100": "Chìa Đuốc Cổ",
+    "trans_50": "Torchkey",
+    "category": "Vật phẩm / Cơ chế",
+    "context_description": "Cổ vật phát sáng dùng để kích hoạt và mở các cánh cửa phong ấn bên trong Cổ Thành (Oldwalls).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Missive",
+    "trans_100": "Mật Thư",
+    "trans_50": "Missive",
+    "category": "Cơ chế / UI",
+    "context_description": "Hệ thống thư từ trao đổi từ các Archon, thủ lĩnh phe phái và điệp viên gửi tới Fatebinder qua mạng lưới bồ câu đưa thư.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Writ of Execution",
+    "trans_100": "Lệnh Hành Quyết",
+    "trans_50": "Writ of Execution",
+    "category": "Pháp trị / Lore",
+    "context_description": "Án lệnh chính thức do Fatebinder tuyên đọc để thi hành án tử theo Luật Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tidecasting",
+    "trans_100": "Thủy Triều Thuật",
+    "trans_50": "Tidecasting",
+    "category": "Ma pháp / Lore",
+    "context_description": "Trường phái ma pháp cổ của School of Tides, điều khiển nước và nguồn lực thủy triều từ hai mặt trăng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Gravelight",
+    "trans_100": "Ánh Trăng Mộ",
+    "trans_50": "Gravelight",
+    "category": "Ma pháp / Lore",
+    "context_description": "Nhánh ma pháp lạnh lẽo rút năng lượng từ mặt trăng thứ hai của Terratus để hút sinh lực kẻ địch và hồi phục đồng đội.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rite of Savagery and Stone",
+    "trans_100": "Nghi Lễ Dã Tính và Đá",
+    "trans_50": "Rite of Savagery and Stone",
+    "category": "Văn hóa / Thú nhân",
+    "context_description": "Nghi lễ trưởng thành khắc nghiệt của bộ tộc thú nhân Stonestalkers.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rite of Blood",
+    "trans_100": "Nghi Lễ Huyết Thệ",
+    "trans_50": "Rite of Blood",
+    "category": "Văn hóa / Thú nhân",
+    "context_description": "Nghi thức thách đấu đẫm máu để tranh đoạt vị trí trong bộ tộc Stonestalkers.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sigil",
+    "trans_100": "Ấn Phù",
+    "trans_50": "Sigil",
+    "category": "Hệ thống Phép thuật",
+    "context_description": "Ký tự/cổ ấn dẫn truyền ma lực để ghép tạo phép thuật tùy biến; phép càng nhiều Ấn Phù thì yêu cầu kỹ năng Lore càng cao.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Core Sigil",
+    "trans_100": "Ấn Phù Lõi",
+    "trans_50": "Core Sigil",
+    "category": "Hệ thống Phép thuật",
+    "context_description": "Thành phần cốt lõi quyết định nguyên tố hoặc hệ phép thuật (gồm 11 hệ: Lửa, Băng, Sét, Đá, Sinh Mệnh, Sinh Lực, Ảo Ảnh, Lực, Terratus, Suy Tàn, Cảm Xúc).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Expression Sigil",
+    "trans_100": "Ấn Phù Hình Thái",
+    "trans_50": "Expression Sigil",
+    "category": "Hệ thống Phép thuật",
+    "context_description": "Thành phần quyết định cách thi triển phép (mục tiêu đơn, hình nón, đường thẳng, diện rộng, tự cường hóa...).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Accent Sigil",
+    "trans_100": "Ấn Phù Biến Thể",
+    "trans_50": "Accent Sigil",
+    "category": "Hệ thống Phép thuật",
+    "context_description": "Thành phần phụ bổ trợ các thông số phép như tầm đánh, bán kính, thời lượng, uy lực, hồi chiêu và độ chính xác.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Enhancement",
+    "trans_100": "Ấn Phù Cường Hóa",
+    "trans_50": "Enhancement",
+    "category": "Hệ thống Phép thuật",
+    "context_description": "Ấn phụ đặc biệt gắn thêm hiệu ứng phụ cho phép (như Huyết Ma Pháp, Trói Chân, Gây Choáng...).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Fire",
+    "trans_100": "Điều Khiển Lửa",
+    "trans_50": "Control Fire",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển Ấn Phù Lửa, tăng độ chính xác và tỷ lệ chí mạng cho hỏa phép.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Frost",
+    "trans_100": "Điều Khiển Băng",
+    "trans_50": "Control Frost",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển Ấn Phù Băng, tăng độ chính xác cho băng phép.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Lightning",
+    "trans_100": "Điều Khiển Sét",
+    "trans_50": "Control Lightning",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển Ấn Phù Sét, tăng độ chính xác cho lôi phép.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Stone",
+    "trans_100": "Điều Khiển Đá",
+    "trans_50": "Control Stone",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển Ấn Phù Đá và địa chấn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Life",
+    "trans_100": "Điều Khiển Sinh Mệnh",
+    "trans_50": "Control Life",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép chữa lành và bảo hộ sinh mệnh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Vigor",
+    "trans_100": "Điều Khiển Sinh Lực",
+    "trans_50": "Control Vigor",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép cường hóa thể chất và tốc độ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Illusions",
+    "trans_100": "Điều Khiển Ảo Ảnh",
+    "trans_50": "Control Illusions",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép ảo ảnh, né tránh và mê hoặc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Force",
+    "trans_100": "Điều Khiển Lực",
+    "trans_50": "Control Force",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép động năng, đẩy lùi và sóng xung kích.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Gravelight",
+    "trans_100": "Điều Khiển Ánh Trăng Mộ",
+    "trans_50": "Control Gravelight",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép ánh trăng hút sinh lực đặc trưng của Eb.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Atrophy",
+    "trans_100": "Điều Khiển Suy Tàn",
+    "trans_50": "Control Atrophy",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép nguyền rủa làm suy yếu, ăn mòn kẻ địch.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Emotions",
+    "trans_100": "Điều Khiển Cảm Xúc",
+    "trans_50": "Control Emotions",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển phép tác động tâm trí, gây sợ hãi hoặc cuồng nộ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Control Terratus",
+    "trans_100": "Điều Khiển Terratus",
+    "trans_50": "Control Terratus",
+    "category": "Kỹ năng Ma pháp",
+    "context_description": "Kỹ năng điều khiển ma pháp cổ xưa gắn liền với bản nguyên thế giới Terratus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Might",
+    "trans_100": "Sức Mạnh",
+    "trans_50": "Might",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính thể chất giúp tăng sát thương vũ khí vật lý, uy lực kỹ năng và Kháng Thể Lực (Endurance Defense).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Finesse",
+    "trans_100": "Tinh Xảo",
+    "trans_50": "Finesse",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính khéo léo tăng Độ Chính Xác (Accuracy) đòn đánh/phép và tỷ lệ Lệch Đòn (Deflection).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Quickness",
+    "trans_100": "Nhanh Nhẹn",
+    "trans_50": "Quickness",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính tốc độ giúp giảm Thời Gian Hồi Chiêu (Cooldown) của kỹ năng và phép thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Vitality",
+    "trans_100": "Sinh Lực",
+    "trans_50": "Vitality",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính bền bỉ giúp tăng Máu tối đa (Health) và Kháng Thể Lực / Ý Chí.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wits",
+    "trans_100": "Trí Tuệ",
+    "trans_50": "Wits",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính sắc bén giúp tăng Uy Lực Phép Thuật (Spell Strength) và Kháng Ma Pháp (Magic Defense).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Resolve",
+    "trans_100": "Nghị Lực",
+    "trans_50": "Resolve",
+    "category": "Thuộc tính",
+    "context_description": "Thuộc tính ý chí tăng Kháng Ý Chí (Will), Kháng Thể Lực, Kháng Ma Pháp và kéo dài thời gian Hiệu Ứng Xấu (Afflictions) gây ra.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lore",
+    "trans_100": "Học Thức",
+    "trans_50": "Lore",
+    "category": "Kỹ năng",
+    "context_description": "Kỹ năng tri thức và ma pháp: quyết định độ phức tạp phép thuật có thể ghép/thi triển và mở các lựa chọn hội thoại uyên bác.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Athletics",
+    "trans_100": "Thể Lực",
+    "trans_50": "Athletics",
+    "category": "Kỹ năng",
+    "context_description": "Kỹ năng vận động dùng để leo trèo, vượt chướng ngại, tăng kháng đẩy lùi và mở kiểm tra thể lực trong hội thoại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Subterfuge",
+    "trans_100": "Mưu Mẹo",
+    "trans_50": "Subterfuge",
+    "category": "Kỹ năng",
+    "context_description": "Kỹ năng ẩn thân, phá khóa, gỡ bẫy và lừa lọc trong hội thoại.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Performance",
+    "trans_100": "Diễn Xướng",
+    "trans_50": "Performance",
+    "category": "Kỹ năng",
+    "context_description": "Kỹ năng biểu diễn và ca xướng — đặc biệt quan trọng với các Khúc Ca (Songs) của Sirin.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Parry",
+    "trans_100": "Đỡ Đòn",
+    "trans_50": "Parry",
+    "category": "Kỹ năng / Phòng thủ",
+    "context_description": "Chỉ số phòng thủ cận chiến, chống lại đòn tấn công bằng vũ khí tầm gần.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dodge",
+    "trans_100": "Né Tránh",
+    "trans_50": "Dodge",
+    "category": "Kỹ năng / Phòng thủ",
+    "context_description": "Chỉ số phòng thủ tầm xa, dùng để né cung tên, vũ khí ném và đạn phép.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "One-Handed Weapons",
+    "trans_100": "Vũ Khí Một Tay",
+    "trans_50": "One-Handed Weapons",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi sử dụng vũ khí một tay (thường kết hợp khiên hoặc tay trống tăng chính xác).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Two-Handed Weapons",
+    "trans_100": "Vũ Khí Hai Tay",
+    "trans_50": "Two-Handed Weapons",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi sử dụng đại kiếm, rìu lớn, giáo hai tay gây sát thương mạnh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dual Wield",
+    "trans_100": "Song Vũ Khí",
+    "trans_50": "Dual Wield",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi cầm hai vũ khí cùng lúc để đánh nhanh liên tiếp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bows",
+    "trans_100": "Cung Tên",
+    "trans_50": "Bows",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi dùng cung tầm xa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thrown Weapons",
+    "trans_100": "Vũ Khí Ném",
+    "trans_50": "Thrown Weapons",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi dùng lao, dao ném tầm trung.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magic Staff",
+    "trans_100": "Pháp Trượng",
+    "trans_50": "Magic Staff",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo khi dùng gậy phép bắn đạn ma thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Unarmed Combat",
+    "trans_100": "Tay Không",
+    "trans_50": "Unarmed Combat",
+    "category": "Kỹ năng Vũ khí",
+    "context_description": "Độ thành thạo chiến đấu bằng nắm đấm hoặc vuốt thú nhân.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Reputation",
+    "trans_100": "Danh Tiếng",
+    "trans_50": "Reputation",
+    "category": "Cơ chế Danh tiếng",
+    "context_description": "Hệ thống đo lường thái độ của phe phái và đồng đội theo hai trục độc lập: Ủng Hộ/Phẫn Nộ (phe phái) và Trung Thành/Khiếp Sợ (đồng đội).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Favor",
+    "trans_100": "Ủng Hộ",
+    "trans_50": "Favor",
+    "category": "Cơ chế Danh tiếng",
+    "context_description": "Trục danh tiếng tích cực với phe phái/Archon khi giúp đỡ hoặc chia sẻ lập trường; mở khóa kỹ năng thưởng theo bậc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wrath",
+    "trans_100": "Phẫn Nộ",
+    "trans_50": "Wrath",
+    "category": "Cơ chế Danh tiếng",
+    "context_description": "Trục danh tiếng thù địch với phe phái/Archon khi chống đối hoặc phản bội; đạt bậc cao vẫn mở khóa kỹ năng đặc thù riêng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Loyalty",
+    "trans_100": "Trung Thành",
+    "trans_50": "Loyalty",
+    "category": "Cơ chế Danh tiếng",
+    "context_description": "Trục danh tiếng đồng đội thể hiện sự kính trọng và gắn kết; mở khóa kỹ năng phối hợp (Companion Combo) nhánh Trung Thành.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fear",
+    "trans_100": "Khiếp Sợ",
+    "trans_50": "Fear",
+    "category": "Cơ chế Danh tiếng",
+    "context_description": "Trục danh tiếng đồng đội thể hiện sự khuất phục vì sợ hãi; không phải hình phạt mà mở khóa nhánh kỹ năng phối hợp riêng đầy uy áp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Betray Alliance",
+    "trans_100": "Phản Bội Liên Minh",
+    "trans_50": "Betray Alliance",
+    "category": "Cơ chế Cốt truyện",
+    "context_description": "Lựa chọn phá vỡ giao ước với phe đồng minh hiện tại, chuyển sang con đường đối đầu hoặc Độc Hành (Anarchist).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Accuracy",
+    "trans_100": "Độ Chính Xác",
+    "trans_50": "Accuracy",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Chỉ số đối chiếu với Phòng Thủ mục tiêu để quyết định kết quả Trượt, Sượt, Trúng hay Chí Mạng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Precision",
+    "trans_100": "Độ Chuẩn Xác",
+    "trans_50": "Precision",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Tỷ lệ nâng cấp một đòn Trúng (Hit) thành Chí Mạng (Crit).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Deflection",
+    "trans_100": "Lệch Đòn",
+    "trans_50": "Deflection",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Tỷ lệ hạ bậc đòn đánh nhận vào (Chí Mạng → Trúng, Trúng → Sượt).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Armor",
+    "trans_100": "Giáp",
+    "trans_50": "Armor",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Chỉ số giảm trực tiếp sát thương nhận vào theo từng loại sát thương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Armor Penetration",
+    "trans_100": "Xuyên Giáp",
+    "trans_50": "Armor Penetration",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Bỏ qua một phần chỉ số Giáp của mục tiêu khi gây sát thương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Endurance Defense",
+    "trans_100": "Kháng Thể Lực",
+    "trans_50": "Endurance Defense",
+    "category": "Phòng thủ",
+    "context_description": "Phòng thủ chống độc, bệnh tật, chảy máu và hiệu ứng tác động nội thể.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Will Defense",
+    "trans_100": "Kháng Ý Chí",
+    "trans_50": "Will Defense",
+    "category": "Phòng thủ",
+    "context_description": "Phòng thủ chống hiệu ứng tâm trí như Hoang Mang, Khiếp Sợ, Mê Hoặc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magic Defense",
+    "trans_100": "Kháng Ma Pháp",
+    "trans_50": "Magic Defense",
+    "category": "Phòng thủ",
+    "context_description": "Phòng thủ chống sát thương Bí Thuật (Arcane) và các phép thuật bất lợi.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Physical Defense",
+    "trans_100": "Phòng Thủ Vật Lý",
+    "trans_50": "Physical Defense",
+    "category": "Phòng thủ",
+    "context_description": "Gồm Đỡ Đòn (Parry) cho cận chiến và Né Tránh (Dodge) cho tầm xa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Miss",
+    "trans_100": "Trượt",
+    "trans_50": "Miss",
+    "category": "Kết quả Đòn đánh",
+    "context_description": "Đòn đánh hoàn toàn hụt mục tiêu, không gây sát thương hay hiệu ứng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Graze",
+    "trans_100": "Sượt",
+    "trans_50": "Graze",
+    "category": "Kết quả Đòn đánh",
+    "context_description": "Đòn đánh sượt qua, chỉ gây một phần sát thương và thời lượng hiệu ứng ngắn hơn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hit",
+    "trans_100": "Trúng",
+    "trans_50": "Hit",
+    "category": "Kết quả Đòn đánh",
+    "context_description": "Đòn đánh trúng chuẩn, gây 100% sát thương và thời lượng hiệu ứng cơ bản.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Crit",
+    "trans_100": "Chí Mạng",
+    "trans_50": "Crit",
+    "category": "Kết quả Đòn đánh",
+    "context_description": "Đòn đánh cực hiểm, tăng mạnh cả sát thương lẫn thời lượng hiệu ứng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Recovery",
+    "trans_100": "Hồi Thế",
+    "trans_50": "Recovery",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Khoảng thời gian chờ giữa các đòn đánh thường; giáp càng nặng thì thời gian Hồi Thế càng dài.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Ability Cooldown",
+    "trans_100": "Hồi Chiêu Kỹ Năng",
+    "trans_50": "Ability Cooldown",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Thời gian chờ trước khi có thể kích hoạt lại một kỹ năng chủ động hoặc phép thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Engagement",
+    "trans_100": "Khóa Cận Chiến",
+    "trans_50": "Engagement",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Trạng thái áp sát ghìm chân địch trong cận chiến; nếu địch tự ý rút lui sẽ dính Đòn Đánh Thoát Giao Tranh (Disengagement Attack).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Disengagement Defense",
+    "trans_100": "Kháng Thoát Giao Tranh",
+    "trans_50": "Disengagement Defense",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Chỉ số phòng thủ cộng thêm chống lại đòn đánh cơ hội khi rút khỏi trạng thái Khóa Cận Chiến.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Interrupt",
+    "trans_100": "Ngắt Đòn",
+    "trans_50": "Interrupt",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Làm gián đoạn hành động hoặc phép thuật mục tiêu đang chuẩn bị thi triển.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Riposte",
+    "trans_100": "Phản Đòn",
+    "trans_50": "Riposte",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Đòn phản công tự động lập tức khi Đỡ Đòn (Parry) thành công đòn cận chiến của địch.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Health",
+    "trans_100": "Máu",
+    "trans_50": "Health",
+    "category": "Chỉ số",
+    "context_description": "Sinh lực sống còn của nhân vật trong chiến đấu; về 0 nhân vật sẽ gục ngã hoặc tử trận.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wounds",
+    "trans_100": "Trọng Thương",
+    "trans_50": "Wounds",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "Chấn thương nặng kéo dài cho đến khi nghỉ ngơi; mỗi vết Trọng Thương làm giảm Máu tối đa và chỉ số chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Breath",
+    "trans_100": "Hơi Thở",
+    "trans_50": "Breath",
+    "category": "Cơ chế Sirin",
+    "context_description": "Tài nguyên tích lũy khi Sirin hát các Đoạn Ca (Stanza), dùng để tung ra Khúc Aria uy lực cao.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Song",
+    "trans_100": "Khúc Ca",
+    "trans_50": "Song",
+    "category": "Cơ chế Sirin",
+    "context_description": "Chuỗi giai điệu ma pháp liên tục của Sirin tự động ngân vang khi giao chiến, ghép từ nhiều Đoạn Ca (Stanza).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stanza",
+    "trans_100": "Đoạn Ca",
+    "trans_50": "Stanza",
+    "category": "Cơ chế Sirin",
+    "context_description": "Từng khúc nhạc cấu thành nên một Khúc Ca của Sirin, kích hoạt hiệu ứng buff hoặc debuff theo nhịp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Scouting",
+    "trans_100": "Trinh Sát",
+    "trans_50": "Scouting",
+    "category": "Cơ chế Khám phá",
+    "context_description": "Chế độ di chuyển lén lút để tránh địch và phát hiện bẫy hoặc vật phẩm ẩn giấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Camping Supplies",
+    "trans_100": "Nhu Yếu Phẩm Cắm Trại",
+    "trans_50": "Camping Supplies",
+    "category": "Vật phẩm / Cơ chế",
+    "context_description": "Vật tư cần thiết để nghỉ ngơi hồi phục Máu và chữa Trọng Thương ngoài thực địa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stash",
+    "trans_100": "Kho Đồ Chung",
+    "trans_50": "Stash",
+    "category": "UI / Kho đồ",
+    "context_description": "Rương chứa đồ vô hạn dùng chung của cả nhóm cho trang bị dư thừa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Artifact",
+    "trans_100": "Cổ Vật",
+    "trans_50": "Artifact",
+    "category": "Trang bị",
+    "context_description": "Vũ khí hoặc giáp trụ huyền thoại sở hữu năng lực ma pháp độc nhất và danh tiếng (Renown) riêng tăng tiến qua chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Renown",
+    "trans_100": "Uy Danh Cổ Vật",
+    "trans_50": "Renown",
+    "category": "Cơ chế Cổ vật",
+    "context_description": "Mức độ nổi tiếng của Cổ Vật (Artifact) tăng dần khi sử dụng trong chiến đấu, mở khóa sức mạnh ẩn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "DPS",
+    "trans_100": "Sát Thương/Giây",
+    "trans_50": "DPS",
+    "category": "Chỉ số",
+    "context_description": "Damage Per Second — sát thương trung bình mỗi giây của vũ khí.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Damage Types",
+    "trans_100": "Loại Sát Thương",
+    "trans_50": "Damage Types",
+    "category": "Cơ chế Chiến đấu",
+    "context_description": "9 loại sát thương trong Tyranny: Chém (Slash), Đâm (Pierce), Đập (Crush), Cháy (Burn), Giật (Shock), Băng (Freeze), Bí Thuật (Arcane), Ăn Mòn (Corrode) và Thuần (Raw).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Affliction",
+    "trans_100": "Hiệu Ứng Bất Lợi",
+    "trans_50": "Affliction",
+    "category": "Trạng thái",
+    "context_description": "Nhóm trạng thái bất lợi gộp nhiều hiệu ứng giảm sức mạnh lên nhân vật trong chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Bleeding",
+    "trans_100": "Chảy Máu",
+    "trans_50": "Bleeding",
+    "category": "Trạng thái xấu",
+    "context_description": "Gây sát thương Thuần (Raw) theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Blinded",
+    "trans_100": "Mù Lòa",
+    "trans_50": "Blinded",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm mạnh Độ Chính Xác (-30 Accuracy).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Burning",
+    "trans_100": "Bỏng Cháy",
+    "trans_50": "Burning",
+    "category": "Trạng thái xấu",
+    "context_description": "Gây sát thương Cháy (Burn) theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Confused",
+    "trans_100": "Hoang Mang",
+    "trans_50": "Confused",
+    "category": "Trạng thái xấu",
+    "context_description": "Khiến mục tiêu mất phương hướng, đi lại vô định.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dazed",
+    "trans_100": "Choáng Váng",
+    "trans_50": "Dazed",
+    "category": "Trạng thái xấu",
+    "context_description": "Tăng thời gian Hồi Thế (Recovery) thêm 50%.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Degenerating",
+    "trans_100": "Hoại Tử",
+    "trans_50": "Degenerating",
+    "category": "Trạng thái xấu",
+    "context_description": "Gây sát thương Ăn Mòn (Corrode) theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Disarmed",
+    "trans_100": "Tước Vũ Khí",
+    "trans_50": "Disarmed",
+    "category": "Trạng thái xấu",
+    "context_description": "Buộc chiến đấu tay không và không thể đổi bộ vũ khí.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Diseased",
+    "trans_100": "Nhiễm Bệnh",
+    "trans_50": "Diseased",
+    "category": "Trạng thái xấu",
+    "context_description": "Gây sát thương Thuần theo thời gian và ngăn thi triển phép thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Drowning",
+    "trans_100": "Ngạt Nước",
+    "trans_50": "Drowning",
+    "category": "Trạng thái xấu",
+    "context_description": "Hiệu ứng đặc trưng của Thủy Triều Thuật khiến mục tiêu khó thở và nhận sát thương liên tục.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Enraged",
+    "trans_100": "Cuồng Nộ",
+    "trans_50": "Enraged",
+    "category": "Trạng thái",
+    "context_description": "Giảm thời gian Hồi Thế 25% và tăng 15% Máu tối đa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Fatigued",
+    "trans_100": "Kiệt Sức",
+    "trans_50": "Fatigued",
+    "category": "Trạng thái xấu",
+    "context_description": "Tăng thời gian Hồi Thế 25% và giảm 5 Nhanh Nhẹn (Quickness).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frightened",
+    "trans_100": "Hoảng Sợ",
+    "trans_50": "Frightened",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm Kháng Ý Chí (Will) đi 30%.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Frozen",
+    "trans_100": "Đóng Băng",
+    "trans_50": "Frozen",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm mạnh tốc độ di chuyển, làm chậm hoạt ảnh 70% và giảm Giáp chống Đập.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hobbled",
+    "trans_100": "Què Quặt",
+    "trans_50": "Hobbled",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm mạnh tốc độ di chuyển (-3).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Marked",
+    "trans_100": "Bị Đánh Dấu",
+    "trans_50": "Marked",
+    "category": "Trạng thái xấu",
+    "context_description": "Kẻ tấn công vào mục tiêu này được cộng thêm 20 Độ Chính Xác.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Paralyzed",
+    "trans_100": "Tê Liệt",
+    "trans_50": "Paralyzed",
+    "category": "Trạng thái xấu",
+    "context_description": "Đóng cứng hoàn toàn, không thể hành động và giảm 30 Đỡ Đòn/Né Tránh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Petrified",
+    "trans_100": "Hóa Đá",
+    "trans_50": "Petrified",
+    "category": "Trạng thái xấu",
+    "context_description": "Hóa cứng thành đá, ngừng mọi hành động và giảm 50 Đỡ Đòn/Né Tránh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Poisoned",
+    "trans_100": "Trúng Độc",
+    "trans_50": "Poisoned",
+    "category": "Trạng thái xấu",
+    "context_description": "Gây sát thương độc ăn mòn theo thời gian.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Prone",
+    "trans_100": "Ngã Sấp",
+    "trans_50": "Prone",
+    "category": "Trạng thái xấu",
+    "context_description": "Bị đánh ngã xuống đất và giảm 10 Đỡ Đòn/Né Tránh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rooted",
+    "trans_100": "Trói Chân",
+    "trans_50": "Rooted",
+    "category": "Trạng thái xấu",
+    "context_description": "Không thể di chuyển nhưng vẫn có thể tấn công và phòng thủ tại chỗ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Silenced",
+    "trans_100": "Câm Lặng",
+    "trans_50": "Silenced",
+    "category": "Trạng thái xấu",
+    "context_description": "Không thể thi triển phép thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spell Breached",
+    "trans_100": "Phá Kháng Phép",
+    "trans_50": "Spell Breached",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm 5 Giáp kháng Lửa, Băng, Sét và Bí Thuật.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Stunned",
+    "trans_100": "Choáng",
+    "trans_50": "Stunned",
+    "category": "Trạng thái xấu",
+    "context_description": "Choáng hoàn toàn không thể hành động, giảm 30 Đỡ Đòn/Né Tránh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Sundered",
+    "trans_100": "Vỡ Giáp",
+    "trans_50": "Sundered",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm 5 Giáp chống Đập, Đâm và Chém.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Suspended",
+    "trans_100": "Lơ Lửng",
+    "trans_50": "Suspended",
+    "category": "Trạng thái xấu",
+    "context_description": "Bị nhấc bổng không thể di chuyển hay đánh, chỉ bị trúng đòn tầm xa.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Taunted",
+    "trans_100": "Bị Khiêu Khích",
+    "trans_50": "Taunted",
+    "category": "Trạng thái xấu",
+    "context_description": "Bị ép buộc phải tấn công kẻ khiêu khích mình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Terrified",
+    "trans_100": "Kinh Hoàng",
+    "trans_50": "Terrified",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm 30% Kháng Ý Chí và buộc mục tiêu bỏ chạy tán loạn.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Weakened",
+    "trans_100": "Suy Nhược",
+    "trans_50": "Weakened",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm 5 Sức Mạnh (Might).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Asleep",
+    "trans_100": "Ngủ Mê",
+    "trans_50": "Asleep",
+    "category": "Trạng thái xấu",
+    "context_description": "Giảm 50 Đỡ Đòn/Né Tránh, tỉnh lại ngay khi nhận sát thương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Focused",
+    "trans_100": "Tập Trung",
+    "trans_50": "Focused",
+    "category": "Trạng thái tốt",
+    "context_description": "Tăng Độ Chính Xác và khả năng tập trung trong chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Inspired",
+    "trans_100": "Khích Lệ",
+    "trans_50": "Inspired",
+    "category": "Trạng thái tốt",
+    "context_description": "Tăng tinh thần và các chỉ số chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Invigorated",
+    "trans_100": "Tràn Đầy Sinh Lực",
+    "trans_50": "Invigorated",
+    "category": "Trạng thái tốt",
+    "context_description": "Tăng tốc độ hồi phục và sức bền trong chiến đấu.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Toughened",
+    "trans_100": "Cường Tráng",
+    "trans_50": "Toughened",
+    "category": "Trạng thái tốt",
+    "context_description": "Tăng khả năng chống chịu và giáp trụ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Steadfast Insignia",
+    "trans_100": "Huy Hiệu Kiên Định",
+    "trans_50": "Steadfast Insignia",
+    "category": "Cổ vật",
+    "context_description": "Huy hiệu chế tác theo quân kỳ vương quốc Stalwart, từng được mọi Đệ Nhất Nhiếp Chính đeo bên mình.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Wave's Crest",
+    "trans_100": "Đỉnh Sóng Triều",
+    "trans_50": "Wave's Crest",
+    "category": "Cổ vật",
+    "context_description": "Cổ vật của Trường Thủy Triều (School of Tides), tăng cường sức mạnh ma pháp nước và ánh trăng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Helm of the First Regent",
+    "trans_100": "Mũ Giáp Đệ Nhất Nhiếp Chính",
+    "trans_50": "Helm of the First Regent",
+    "category": "Cổ vật",
+    "context_description": "Chiếc mũ nghi lễ huyền thoại của các Đệ Nhất Nhiếp Chính vương quốc Stalwart.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Magebane Helm",
+    "trans_100": "Mũ Khắc Pháp Sư",
+    "trans_50": "Magebane Helm",
+    "category": "Cổ vật",
+    "context_description": "Mũ giáp sắt do bậc thầy Zdenya của Forge-Bound rèn để khắc chế lũ Bane và ma pháp.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Azure Shield",
+    "trans_100": "Khiên Lam Ngọc",
+    "trans_50": "The Azure Shield",
+    "category": "Cổ vật",
+    "context_description": "Chiếc khiên huyền thoại của Quán Quân xứ Azure, bị bộ tộc Stonestalkers chiếm giữ trong chiến tranh.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Staff of Hours",
+    "trans_100": "Pháp Trượng Thời Gian",
+    "trans_50": "Staff of Hours",
+    "category": "Cổ vật",
+    "context_description": "Cây gậy cổ của Thủ Thư thành Vellum Citadel, người trông giữ Kho Lưu Trữ Tĩnh Lặng.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Face of Judgment",
+    "trans_100": "Mặt Nạ Phán Xét",
+    "trans_50": "The Face of Judgment",
+    "category": "Cổ vật",
+    "context_description": "Chiếc mặt nạ sắt biểu tượng của Tunon the Adjudicator.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Peacemaker",
+    "trans_100": "Chùy Bình Định",
+    "trans_50": "The Peacemaker",
+    "category": "Cổ vật",
+    "context_description": "Cây chiến chùy uy lực mà Graven Ashe sử dụng để chinh phạt The Tiers nhân danh Kyros.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Final Scream",
+    "trans_100": "Tiếng Thét Cuối Cùng",
+    "trans_50": "The Final Scream",
+    "category": "Cổ vật",
+    "context_description": "Cây chùy đồng hai mặt rực lửa xanh mà The Voices of Nerat mang theo.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Binding of Shadows",
+    "trans_100": "Găng Trói Bóng Tối",
+    "trans_50": "The Binding of Shadows",
+    "category": "Cổ vật",
+    "context_description": "Đôi găng tay thấm đẫm quyền năng thao túng bóng đêm của Bleden Mark suốt nhiều thế kỷ.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Gravebow",
+    "trans_100": "Cung Mộ Địa",
+    "trans_50": "The Gravebow",
+    "category": "Cổ vật",
+    "context_description": "Cây cung thất truyền nhiều thế kỷ trong Cổ Thành, từng được một vị Archon cổ xưa dùng để đẩy lùi lũ Bane.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Sunlance",
+    "trans_100": "Thương Thái Dương",
+    "trans_50": "The Sunlance",
+    "category": "Cổ vật",
+    "context_description": "Thánh thương thất truyền của Nhà Vendrien, từng được Nữ Hoàng xứ Apex dùng để đánh đuổi lũ Bane.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tempest",
+    "trans_100": "Bão Tố",
+    "trans_50": "Tempest",
+    "category": "Cổ vật",
+    "context_description": "Vũ khí rèn từ khối sắt bị sét đánh giữa lõi một Tháp Đỉnh sụp đổ, luôn kéo theo giông tố.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Deathbringer",
+    "trans_100": "Sứ Giả Tử Thần",
+    "trans_50": "Deathbringer",
+    "category": "Cổ vật",
+    "context_description": "Vũ khí thấm đẫm ma pháp Forge-Bound và mảnh hắc diện thạch lấy từ Thư Viện Cháy.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Snowfang",
+    "trans_100": "Nanh Tuyết",
+    "trans_50": "Snowfang",
+    "category": "Cổ vật",
+    "context_description": "Vũ khí do nghệ nhân Forge-Bound yểm hàn khí mùa đông phương Bắc.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Heart's Blood",
+    "trans_100": "Huyết Tâm Kiếm",
+    "trans_50": "Heart's Blood",
+    "category": "Cổ vật",
+    "context_description": "Thanh kiếm ma pháp khơi dậy cơn khát máu và nỗi đau mãnh liệt nơi người cầm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Nightwalker Boots",
+    "trans_100": "Ủng Bộ Hành Đêm",
+    "trans_50": "Nightwalker Boots",
+    "category": "Cổ vật",
+    "context_description": "Đôi ủng làm từ da Rending-Hound và yểm ma thuật Forge-Bound, mang lại khả năng ẩn thân siêu phàm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "The Baneward",
+    "trans_100": "Thuẫn Trừ Tà Bane",
+    "trans_50": "The Baneward",
+    "category": "Cổ vật",
+    "context_description": "Chiếc khiên do Forge-Bound rèn bằng tinh chất của lũ Bane bị tiêu diệt.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Scales of Mercy",
+    "trans_100": "Cán Cân Khoan Dung",
+    "trans_50": "Scales of Mercy",
+    "category": "Cổ vật",
+    "context_description": "Biểu tượng vai trò của Fatebinder trong Đế chế Kyros, hai đĩa cân khắc chữ CÔNG LÝ và XUNG ĐỘT.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Hammer of Sunder",
+    "trans_100": "Búa Phá Thành Sunder",
+    "trans_50": "Hammer of Sunder",
+    "category": "Cổ vật",
+    "context_description": "Chiếc chiến búa thất truyền từng bảo vệ thành phố Sunder thuộc Stalwart.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Songbird's Bridle",
+    "trans_100": "Mũ Khóa Chim Hót",
+    "trans_50": "Songbird's Bridle",
+    "category": "Cổ vật / Lore",
+    "context_description": "Chiếc mũ sắt khóa chặt đầu Sirin do The Voices of Nerat áp đặt nhằm kìm hãm giọng hát ma pháp của cô.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Dauntless",
+    "trans_100": "Kiếm Vô Úy",
+    "trans_50": "Dauntless",
+    "category": "Cổ vật / Vật phẩm",
+    "context_description": "Thanh đại kiếm cổ vật gia truyền của Hội Đồng Nhiếp Chính Stalwart và Quân Đoàn Bất Khuất tại Mộ Kiếm (Blade Grave).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Path of the Damned",
+    "trans_100": "Con Đường Kẻ Bị Nguyền",
+    "trans_50": "Path of the Damned",
+    "category": "Cơ chế / Độ khó",
+    "context_description": "Cấp độ khó cao nhất trong Tyranny (đồng bộ chuẩn Obsidian cùng Pillars of Eternity 1 & 2).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Censor",
+    "trans_100": "Kiểm Duyệt Quan",
+    "trans_50": "Censor",
+    "category": "Nhân vật / Chức danh",
+    "context_description": "Thủ lĩnh Hợp Xướng Đỏ phụ trách thanh trừng và chiếm đoạt tri thức cấm tại Thư Viện Cháy (Burning Library).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Jagged Remedy",
+    "trans_100": "Liều Thuốc Sắc Lẻm",
+    "trans_50": "Jagged Remedy",
+    "category": "Nhân vật / Hợp Xướng Đỏ",
+    "context_description": "Chỉ huy tàn bạo của Hợp Xướng Đỏ đóng quân tại Ngã Ba Thợ Bẫy (Trapper's Junction) thuộc vùng Mộ Kiếm.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Rust Canyons",
+    "trans_100": "Hẻm Núi Rỉ Sét",
+    "trans_50": "Rust Canyons",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Khu vực hẻm núi phủ đầy bụi sắt gỉ và xác binh khí tại vùng Mộ Kiếm (Blade Grave), nơi diễn ra giao tranh giữa Quân Đoàn Bất Khuất và quân đội Kyros. Khóa thống nhất chính tả 'Rỉ Sét' (không dùng 'Gỉ Sét').",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Oldwalls Breach",
+    "trans_100": "Cửa Vỡ Cổ Thành",
+    "trans_50": "Oldwalls Breach",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Khe hở bị phá vỡ dẫn vào khu Cổ Thành (Oldwalls) tại vùng Mộ Kiếm (Blade Grave), nơi người chơi truy tìm Huy Hiệu Kiên Định và Tháp Đỉnh Đại Dương.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Tripnettle Wilderness",
+    "trans_100": "Vùng Hoang Gai Tầm Ma",
+    "trans_50": "Tripnettle Wilderness",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Vùng đất hoang dã rậm rạp cây gai tầm ma ở phía bắc thung lũng Giếng Vendrien (Vendrien's Well), nơi ẩn náu của đội quân nổi dậy Vệ Binh Vendrien do Pelox Florian chỉ huy. Dạng rút gọn 'Tripnettle' dịch là 'Gai Tầm Ma'.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Spire Infirmary",
+    "trans_100": "Bệnh Xá Tháp Đỉnh",
+    "trans_50": "Spire Infirmary",
+    "category": "Địa danh / Công trình",
+    "context_description": "Công trình nâng cấp trên Tháp Đỉnh (Spire) cho phép điều chế thuốc, độc dược và huấn luyện kỹ năng chữa trị.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Duskwatch Fort",
+    "trans_100": "Pháo Đài Trạm Canh Hoàng Hôn",
+    "trans_50": "Duskwatch Fort",
+    "category": "Địa danh / Công trình",
+    "context_description": "Pháo đài chiến lược thuộc khu Trạm Canh Hoàng Hôn (Duskwatch) ở vùng Mộ Kiếm, nơi giao tranh giữa Quân Đoàn Bất Khuất và Quân Đoàn Thất Sủng (còn được gọi là Duskwatch Keep).",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Deserter's March",
+    "trans_100": "Đường Đào Ngũ",
+    "trans_50": "Deserter's March",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Tuyến đường hẻo lánh gần Ngã Tư Lethian (Lethian's Crossing), nơi các nhóm lính đánh thuê Huynh Đệ Đồng Thau và quân đào ngũ thường tụ tập.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Passage of Culling",
+    "trans_100": "Lối Thanh Lọc",
+    "trans_50": "Passage of Culling",
+    "category": "Địa danh / Khu vực",
+    "context_description": "Khu vực lối đi hiểm trở ở vùng Biển Đá (Stone Sea), nơi diễn ra Nghi Lễ Thanh Lọc của Bộ Tộc Săn Đá.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Lethian's Mistress",
+    "trans_100": "Tình Nhân Lethian",
+    "trans_50": "Lethian's Mistress",
+    "category": "Địa danh / Công trình",
+    "context_description": "Quán rượu kiêm nhà nghỉ nổi tiếng tại Ngã Tư Lethian (Lethian's Crossing) do Sophia quản lý.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Occulted Jade",
+    "trans_100": "Ngọc Ẩn",
+    "trans_50": "Occulted Jade",
+    "category": "Nhân vật / Archon",
+    "context_description": "Chấp Chính Thủy Triều (Archon of Tides), người sáng lập Trường Thủy Triều (School of Tides) và là thầy của Eb. Bà đã dẫn phần lớn môn đồ vượt biển lưu vong trước khi quân Kyros xâm lược Vùng Tiers.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Thousand Embers",
+    "trans_100": "Ngàn Than Hồng",
+    "trans_50": "Thousand Embers",
+    "category": "Character / Archon",
+    "context_description": "Danh hiệu của vị Chấp Chính Lửa (Archon of Fire) được nhắc tới trong truyền thuyết và lời thoại của Lantry, Eb cùng giao diện cốt truyện Terratus.",
+    "do_not_translate": false
+  },
+  {
+    "term_en": "Archon of Wounds",
+    "trans_100": "Chấp Chính Vết Thương",
+    "trans_50": "Archon of Wounds",
+    "category": "Title / Lore",
+    "context_description": "Danh hiệu Chấp Chính lịch sử/đồn đại gắn với thương tích, được nhắc đến trong lời thoại khu vực Mộ Kiếm (Blade Grave).",
+    "do_not_translate": false
+  }
+]
