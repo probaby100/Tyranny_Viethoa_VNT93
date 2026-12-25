@@ -1,0 +1,31 @@
+# Tệp nhật ký & báo lỗi sinh ra khi chạy game
+*.log
+LogOutput.log
+report_bugs.txt
+
+# Tệp tạm, sao lưu & gỡ lỗi (debug)
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.pdb
+*.swp
+*~
+~$*.xlsx
+~$*.docx
+
+# Thư mục làm việc nội bộ & dữ liệu tạm (lưu riêng trong thư mục mặc định của Antigravity)
+_Du_Lieu_Lam_Viec/
+workspace_archive/
+scratch/
+__pycache__/
+*.pyc
+.venv/
+
+# Tệp hệ điều hành & trình soạn thảo
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
