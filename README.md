@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.2.1.0160.2-2ea44f?style=flat-square" alt="Phiên bản: v1.2.1.0160.2">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.2.1.0160.3-2ea44f?style=flat-square" alt="Phiên bản: v1.2.1.0160.3">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Base%20%2B%20Bastard%27s%20Wound%20%2B%20Tales%20from%20the%20Tiers-0969da?style=flat-square" alt="Tương thích: Base + Bastard's Wound + Tales from the Tiers">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-100%25%20%2850.330%20chu%E1%BB%97i%29-8250df?style=flat-square" alt="Độ phủ: 100% (50.330 chuỗi)">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-0%20.exe%20%E2%80%A2%20Kh%C3%B4ng%20s%E1%BB%ADa%20t%E1%BB%87p%20g%E1%BB%91c-1f883d?style=flat-square" alt="An toàn: 0 .exe • Không sửa tệp gốc">
@@ -24,7 +24,7 @@
 | :--- | :--- |
 | **Tựa game & DLC hỗ trợ** | ***Tyranny*** — **Base Game** + *Bastard's Wound* + *Tales from the Tiers* + *Portrait Pack* |
 | **Độ phủ bản dịch** | **`50.330` chuỗi (`100%`)** — `50.151` chuỗi StringTable + `179` dòng *Credits* |
-| **Chế độ & Xưng hô** | **`TIẾNG VIỆT 100%`** • **`TIẾNG VIỆT 50%`** • **`ENGLISH`** • **`1.995` biến thể thoại Nữ** bảo toàn 100% lồng tiếng gốc |
+| **Chế độ & Xưng hô** | **`TIẾNG VIỆT 100%`** • **`TIẾNG VIỆT 50%`** • **`ENGLISH`** • **`2.000` biến thể thoại Nữ** bảo toàn 100% lồng tiếng gốc |
 | **Liên kết tra cứu nhanh** | Hoạt động chuẩn xác toàn bộ **`20.660` liên kết `[url=glossary:...]`** và **`455` liên kết `[url=lore:...]`** (*hover tooltip*) ở cả 3 chế độ |
 | **Phông chữ & Giãn dòng** | **`Lora (Phông gốc Việt hóa)`** *(8 kiểu chữ)* & **`Be Vietnam Pro`** *(8 kiểu chữ)* + 3 mức **Giãn dòng đoạn văn** (`Gọn` / `Chuẩn +26%` / `Thoáng +36%`) |
 | **Cơ chế cài đặt** | UnityDoorstop + Harmony • **0 tệp `.exe`** • 100% Offline • Không ghi đè bất kỳ tệp game gốc nào |
@@ -40,7 +40,7 @@
 - **2 bộ phông chữ Việt hóa cân trục dọc chuẩn 100% (`134/134` ký tự Unicode):**
   - **`Lora (Phông gốc)`:** Bổ sung đầy đủ dấu tiếng Việt cho đủ 8 kiểu chữ (thường, nghiêng, đậm, đậm nghiêng cho cả văn bản lẫn nút bấm/tiêu đề giao diện).
   - **`Be Vietnam Pro`:** Phông không chân hiện đại, dịu mắt khi đọc nhiều thư tín và thoại dài, kèm tùy chọn giãn dòng 3 mức trong `Ctrl + F10`.
-- **Phân biệt giới tính Phán Quan Định Mệnh (Nam / Nữ):** Tích hợp `1.995` biến thể thoại Nữ tự nhiên mà vẫn giữ nguyên vẹn 100% lồng tiếng Anh gốc.
+- **Phân biệt giới tính Phán Quan Định Mệnh (Nam / Nữ):** Tích hợp `2.000` biến thể thoại Nữ tự nhiên mà vẫn giữ nguyên vẹn 100% lồng tiếng Anh gốc.
 
 ---
 
@@ -83,7 +83,7 @@
 │   ├── winhttp.dll, doorstop_config.ini, THIRD_PARTY_NOTICES.txt
 │   └── TyrannyVietHoa/
 │       ├── TyrannyVietHoa.dll                         # Thư viện Việt hóa
-│       ├── tyranny_viethoa.tvh                        # Gói dữ liệu hợp nhất 50.330 chuỗi (~4,71 MB)
+│       ├── tyranny_viethoa.tvh                        # Gói dữ liệu hợp nhất 50.330 chuỗi (~4,65 MB)
 │       ├── config.ini                                 # Cấu hình chế độ, phông chữ & độ giãn dòng
 │       ├── fonts/                                     # 2 gói phông Lora_VH & BeVietnamPro (fonts.bundle)
 │       └── 0Harmony.dll, Mono.Cecil*.dll, MonoMod*.dll
@@ -101,6 +101,17 @@
 ## 📝 Lịch sử cập nhật
 
 <details open>
+<summary><b>v1.2.1.0160.3 (29/12/2026)</b> — Tổng rà soát & chuẩn hóa 134 lỗi xưng hô, giới tính và mạch hội thoại</summary>
+
+- **Tổng rà soát 16 thấu kính & sửa `134` chuỗi trên `59` phân đoạn (đồng bộ đủ 4 nhánh `Bản 100 / Bản 50 × Nam / Nữ`):**
+  - Triệt tiêu **`70` lỗi xung đột đại từ nội câu** (`tôi + ngươi/mày`, `chúng tôi + ngươi`, `ta + ông/cô`) và chuẩn hóa **`20` câu dùng nhầm `chúng ta` bao gộp** sang `chúng tôi` / `bọn ta` loại trừ.
+  - Khắc phục **`25` điểm nhảy bậc xưng hô đột ngột** trên đồ thị hội thoại có hướng và các nút hội tụ (*diamond join*) sau khi ánh xạ đủ `1.132/1.137` NPC chủ hội thoại trong dữ liệu game.
+  - Sửa **`6` lỗi gọi sai giới tính NPC**, **`1` lỗi lật giới tính ngôi thứ 3** (`Cô ta` → `Hắn`), đồng bộ **`4` câu lệch bậc Bản 100 ↔ Bản 50**, chuẩn hóa **`7` câu số nhiều ngôi thứ 2**, **`4` cặp câu song sinh**, **`6` câu lạc giọng**, **`3` xưng gọi thân tộc** và nâng tổng biến thể thoại Nữ lên **`2.000` dòng** (giữ nguyên 100% lồng tiếng gốc).
+- **Đóng gói & kiểm định toàn diện:** Cập nhật `tyranny_viethoa.tvh` (`50.330` chuỗi, `4,65 MB`, `CRC32=0x50B593BF`), `0` lỗi kỹ thuật, `0` cảnh báo, `0` bước nhảy xưng hô trên **`141.440` lượt cạnh đồ thị mở rộng** và `100%` nguyên vẹn tệp game gốc.
+
+</details>
+
+<details>
 <summary><b>v1.2.1.0160.2 (26/12/2026)</b> — Hậu kiểm ngữ dụng, sửa đồng âm giao diện & thêm banner tối giản</summary>
 
 - **Hậu kiểm ngữ dụng & đồng âm giao diện (`92` chuỗi trên `41` phân đoạn, đồng bộ cả Bản 100 & Bản 50):**
